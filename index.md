@@ -6,7 +6,7 @@
 大学物理（本科） College Physics (2022F-2023F, Lecturer);   
 [电动力学](https://pan.baidu.com/s/1wKhhRpszfJfvgCwMfBF2wQ?pwd=axfy)（本科）  Electrodynamics (2022S, TA; 2023S-present, Lecturer);   
 [天体物理概论](https://pan.baidu.com/s/1DOZqxN--ruUND3oTtD-srA?pwd=5ipd)（本科）  Introduction to Astrophysics (2023F-present, Lecturer);  
-高等电动力学（研究生） Advanced Electrodynamics (2025F-present, Lecturer).  
+[高等电动力学](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ)（研究生） Advanced Electrodynamics (2025F-present, Lecturer).  
 Reference Books: [Physics](https://www.douban.com/doulist/111696576/), [Astrophysics](https://www.douban.com/doulist/112364872/).  
 
 **Research Interests**         
