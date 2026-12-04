@@ -1,12 +1,4 @@
----
-layout: default
-title: "Xiaodong Duan（段晓东）· Astro"
-description: "High-energy astrophysics, AGN jets and feedback, MHD numerical simulation."
----
-
 # Xiaodong Duan（段晓东）
-
-*High-Energy Astrophysics · AGN Jets and Feedback · MHD Numerical Simulation*
 
 ## Teaching
 
