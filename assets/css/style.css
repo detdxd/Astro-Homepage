@@ -76,7 +76,7 @@ body::after {
 body::before {
   z-index: -2;
   background: url("../images/coma.jpg") center / cover no-repeat;
-  filter: blur(var(--img-blur)) brightness(var(--img-brightness)) saturate(0.95);
+  filter: blur(var(--img-blur)) brightness(var(--img-brightness)) saturate(0.8);
 }
 
 body::after {
