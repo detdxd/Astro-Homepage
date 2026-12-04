@@ -11,7 +11,7 @@ layout: default
 - [天体物理概论 Introduction to Astrophysics](https://pan.baidu.com/s/1DOZqxN--ruUND3oTtD-srA?pwd=5ipd)：本科，2023F–present，Lecturer
 - [高等电动力学 Advanced Electrodynamics](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ)：研究生，2025F–present，Lecturer
 
-参考书目：[Physics](https://www.douban.com/doulist/111696576/)、[Astrophysics](https://www.douban.com/doulist/112364872/)
+参考书目：[物理](https://www.douban.com/doulist/111696576/), [天体物理](https://www.douban.com/doulist/112364872/)
 
 ## Research Interests
 
