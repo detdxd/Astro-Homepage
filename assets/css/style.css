@@ -1,0 +1,187 @@
+/* ==========================================================================
+   Astro Homepage — 朴素样式表（不依赖任何 Jekyll 主题）
+   只保留字号、行距、间距与配色，不画任何装饰性横线或竖线。
+
+   配色开关（改 _layouts/default.html 的 <html> 标签即可）：
+     class="force-dark"   固定暗背景（当前使用）
+     class="force-light"  固定浅背景
+     不加 class           跟随系统
+   ========================================================================== */
+
+/* ---- 浅色 ---- */
+:root {
+  color-scheme: light;
+
+  --bg:        #ffffff;
+  --text:      #1f2328;
+  --text-soft: #57606a;
+  --accent:    #0969da;
+  --max-width: 760px;
+
+  /* 背景图遮罩与亮度 */
+  --scrim-soft:     rgba(255, 255, 255, 0.72);
+  --scrim-strong:   rgba(255, 255, 255, 0.90);
+  --img-brightness: 1.02;
+  --img-blur:       3px;
+}
+
+/* ---- 暗色（系统偏好，或 html.force-dark） ---- */
+@media (prefers-color-scheme: dark) {
+  :root:not(.force-light) {
+    color-scheme: dark;
+
+    --bg:        #0d1117;
+    --text:      #c9d1d9;
+    --text-soft: #8b949e;
+    --accent:    #58a6ff;
+
+    --scrim-soft:     rgba(13, 17, 23, 0.58);
+    --scrim-strong:   rgba(13, 17, 23, 0.86);
+    --img-brightness: 0.85;
+    --img-blur:       3px;
+  }
+}
+
+html.force-dark {
+  color-scheme: dark;
+
+  --bg:        #0d1117;
+  --text:      #c9d1d9;
+  --text-soft: #8b949e;
+  --accent:    #58a6ff;
+
+  --scrim-soft:     rgba(13, 17, 23, 0.58);
+  --scrim-strong:   rgba(13, 17, 23, 0.86);
+  --img-brightness: 0.85;
+  --img-blur:       3px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+/* ---- 背景图：固定铺满视口，轻微模糊压暗，正文浮在其上 ---- */
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -40px;
+  pointer-events: none;
+}
+
+body::before {
+  z-index: -2;
+  background: url("../images/coma.jpg") center / cover no-repeat;
+  filter: blur(var(--img-blur)) brightness(var(--img-brightness)) saturate(0.95);
+}
+
+body::after {
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 30%,
+              var(--scrim-soft) 0%,
+              var(--scrim-strong) 72%);
+}
+
+body {
+  margin: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+               "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-align: left;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 64px 24px 32px;
+}
+
+/* ---- 标题：只靠字号与粗细区分，不加线条 ---- */
+
+h1 {
+  margin: 0 0 0.4em;
+  font-size: 1.9em;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+h2 {
+  margin: 2.2em 0 0.6em;
+  font-size: 1.35em;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 1.8em 0 0.4em;
+  font-size: 1.1em;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+p { margin: 0.8em 0; }
+
+strong { font-weight: 650; }
+
+/* ---- 链接 ---- */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---- 列表 ---- */
+
+ul, ol {
+  margin: 0.8em 0;
+  padding-left: 1.5em;
+}
+
+li { margin: 0.35em 0; }
+
+li::marker { color: var(--text-soft); }
+
+/* ---- 其他 ---- */
+
+hr {
+  margin: 2.4em 0;
+  border: 0;
+  border-top: 1px solid var(--text-soft);
+}
+
+::selection { background: rgba(88, 166, 255, 0.25); }
+
+.site-footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px 3em;
+  font-size: 0.8em;
+  color: var(--text-soft);
+}
+
+/* ---- 窄屏 ---- */
+
+@media (max-width: 640px) {
+  .page { padding: 40px 18px 24px; }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.2em; }
+  .site-footer { padding: 0 18px 2.4em; }
+}
