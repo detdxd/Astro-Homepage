@@ -11,8 +11,6 @@ layout: default
 - [天体物理概论 Introduction to Astrophysics](https://pan.baidu.com/s/1DOZqxN--ruUND3oTtD-srA?pwd=5ipd)：本科，2023F–present，Lecturer
 - [高等电动力学 Advanced Electrodynamics](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ)：研究生，2025F–present，Lecturer
 
-参考书目：[物理](https://www.douban.com/doulist/111696576/), [天体物理](https://www.douban.com/doulist/112364872/)
-
 ## Research Interests
 
 - **Fields:** High-Energy Astrophysics, Galaxies and Cosmology.
@@ -56,6 +54,7 @@ layout: default
 
 ### Studying Resources
 
+- **参考书目:** [物理](https://www.douban.com/doulist/111696576/), [天体物理](https://www.douban.com/doulist/112364872/)
 - **Lectures:** [SHAO Lectures](https://www.koushare.com/topic-hd/i/aar), [USTC Lectures](https://www.koushare.com/topicIndex/i/ustcastro), [NJU Lectures](https://www.koushare.com/space/363505/home), [NAOC Lectures](https://www.newscctv.net/219news/matrix_detail.html?deptId=11471), [KITP Programs](https://www.kitp.ucsb.edu/programs/past)
 - **Open courses:** [KouShare](https://www.koushare.com), [SmartEdu](https://www.smartedu.cn/), [iCourses](https://www.icourses.cn/home/#), [MOOC](https://www.icourse163.org), [Netease Open Course](https://open.163.com/), [Shankar’s *Fundamentals of Physics*: 1](http://open.163.com/special/fundamentalsofphysics/)、[2](http://open.163.com/newview/movie/courseintro?newurl=%2Fspecial%2Fopencourse%2Fphysicsii.html), [NTU OpenCourseWare](http://ocw.aca.ntu.edu.tw/ntu-ocw/)
 - **Education:** [USTC Course Catalog](https://catalog.ustc.edu.cn/plan), [USTC Course Club](https://www.icourse.club/course/), [ACGE](https://www.acge.org.cn/encyclopediaFront/enterEncyclopediaIndex)
