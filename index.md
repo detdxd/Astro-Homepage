@@ -18,15 +18,23 @@ layout: default
 - **Methods:** Numerical Simulation, Analytical Estimation.
 - **Topics:** AGN Jets, AGN Feedback, ICM, CGM, IGM, …
 
-## Academic Contributions
+## Publications
 
 - Proposed the non-monotonic dependence of giant radio source formation on the gas environment from MHD simulations (Duan 2026).
 - Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect for jetted lobe evolution (Duan et al. 2025).
-- Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).
 - Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).
-**Publication List:** [ORCID](https://orcid.org/0000-0002-6921-1899)
+- Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).
+**List:** [ORCID](https://orcid.org/0000-0002-6921-1899)
 
 ## Useful Links
+
+### Studying Resources
+
+- **参考书目:** [物理](https://www.douban.com/doulist/111696576/), [天体物理](https://www.douban.com/doulist/112364872/), [译典](https://yidian.pages.dev/)
+- **Lectures:** [SHAO Lectures](https://www.koushare.com/topic-hd/i/aar), [USTC Lectures](https://www.koushare.com/topicIndex/i/ustcastro), [NJU Lectures](https://www.koushare.com/space/363505/home), [NAOC Lectures](https://www.newscctv.net/219news/matrix_detail.html?deptId=11471), [KITP Programs](https://www.kitp.ucsb.edu/programs/past)
+- **Open courses:** [KouShare](https://www.koushare.com), [SmartEdu](https://www.smartedu.cn/), [iCourses](https://www.icourses.cn/home/#), [MOOC](https://www.icourse163.org), [Netease Open Course](https://open.163.com/), [Shankar’s *Fundamentals of Physics*: 1](http://open.163.com/special/fundamentalsofphysics/)、[2](http://open.163.com/newview/movie/courseintro?newurl=%2Fspecial%2Fopencourse%2Fphysicsii.html), [NTU OpenCourseWare](http://ocw.aca.ntu.edu.tw/ntu-ocw/)
+- **Education:** [USTC Course Catalog](https://catalog.ustc.edu.cn/plan), [USTC Course Club](https://www.icourse.club/course/), [ACGE](https://www.acge.org.cn/encyclopediaFront/enterEncyclopediaIndex)
+- **Handouts:** [Feynman Lectures](http://www.feynmanlectures.caltech.edu/info/), [David Tong](http://www.damtp.cam.ac.uk/user/tong/teaching.html), [Fitzpatrick](http://farside.ph.utexas.edu/teaching.html), [Frank van den Bosch](https://campuspress.yale.edu/vdbosch/), [Bai & Murphy: 1](http://i.astro.tsinghua.edu.cn/~xbai/)、[2](https://lweb.cfa.harvard.edu/~namurphy/teaching.html), [Zingale](https://zingale.github.io/classes.html), [Newman](http://websites.umich.edu/~mejn/cp/programs.html)
 
 ### Literature & Journals
 
@@ -43,23 +51,16 @@ layout: default
 ### Observatories & Experiments
 
 - **Radio:** [LOFAR](https://www.lofar-surveys.org/), [ALMA](https://www.eso.org/public/teles-instr/alma/), [SKA](https://www.skatelescope.org/the-ska-project/), [FAST](https://fast.bao.ac.cn/)
-- **Optical:** [SDSS](https://www.sdss.org/), [HST](https://www.nasa.gov/mission_pages/hubble/main/index.html), [JWST](https://www.nasa.gov/mission_pages/webb/main/index.html), [LAMOST](http://www.lamost.org/public/), [CSST](http://nao.cas.cn/csst/)
-- **X-ray X:** [XMM-Newton](https://www.cosmos.esa.int/web/xmm-newton/home), [Chandra](https://chandra.harvard.edu/), [eROSITA](https://erosita.mpe.mpg.de/), [HXMT](http://hxmtweb.ihep.ac.cn/), [EP](https://ep.bao.ac.cn/ep/), [HUBs](http://hubs.phys.tsinghua.edu.cn/)
-- **Gamma-ray:** [Fermi](https://fermi.gsfc.nasa.gov/), [LHAASO](http://english.ihep.cas.cn/lhaaso/), [DAMPE](http://pmo.cas.cn/dampe/kycg/)
-- **Gravitational Waves:** [LIGO](https://www.ligo.org/), [LISA](https://lisa.nasa.gov/)
+- **Optical/UV/IR:** [SDSS](https://www.sdss.org/), [HST](https://www.nasa.gov/mission_pages/hubble/main/index.html), [JWST](https://www.nasa.gov/mission_pages/webb/main/index.html), [LAMOST](http://www.lamost.org/public/), [CSST](http://nao.cas.cn/csst/)
+- **X-ray:** [XMM-Newton](https://www.cosmos.esa.int/web/xmm-newton/home), [Chandra](https://chandra.harvard.edu/), [eROSITA](https://erosita.mpe.mpg.de/), [HXMT](http://hxmtweb.ihep.ac.cn/), [EP](https://ep.bao.ac.cn/ep/), [HUBs](http://hubs.phys.tsinghua.edu.cn/)
+- **Gamma-ray/CR:** [Fermi](https://fermi.gsfc.nasa.gov/), [LHAASO](http://english.ihep.cas.cn/lhaaso/), [DAMPE](http://pmo.cas.cn/dampe/kycg/)
+- **GW:** [LIGO](https://www.ligo.org/), [LISA](https://lisa.nasa.gov/)
 
 ### Codes & Simulations
 
 - **Codes:** [AMRVAC](http://amrvac.org/), [PLUTO](http://plutocode.ph.unito.it/), [AstroNumiX](https://astronomix-mhd.web.app/index.html), [ZEUS-MP](https://github.com/bwoshea/ZEUS-MP_2), [BHAC](https://bhac.science/), [Athena++](https://princetonuniversity.github.io/athena/download.html), [ILGRMHD](http://astro.phys.wvu.edu/zetienne/ILGRMHD/index.html), [RAMSES](https://bitbucket.org/rteyssie/ramses/src/master/), [Enzo](https://enzo-project.org/), [Arepo](https://arepo-code.org/), [MESA](https://docs.mesastar.org/)
-- **Simulations:** [IllustrisTNG](https://www.tng-project.org/), [EAGLE](http://eagle.strw.leidenuniv.nl/), [FIRE](https://fire.northwestern.edu/), [SIMBA](http://simba.roe.ac.uk/), [Skies & Universes](http://skiesanduniverses.iaa.es/)
+- **Simulations:** [IllustrisTNG](https://www.tng-project.org/), [EAGLE](http://eagle.strw.leidenuniv.nl/), [FIRE](https://fire.northwestern.edu/), [SIMBA](http://simba.roe.ac.uk/), [Skies & Universes](http://skiesanduniverses.iaa.es/).
 
-### Studying Resources
-
-- **参考书目:** [物理](https://www.douban.com/doulist/111696576/), [天体物理](https://www.douban.com/doulist/112364872/), [译典](https://yidian.pages.dev/)
-- **Lectures:** [SHAO Lectures](https://www.koushare.com/topic-hd/i/aar), [USTC Lectures](https://www.koushare.com/topicIndex/i/ustcastro), [NJU Lectures](https://www.koushare.com/space/363505/home), [NAOC Lectures](https://www.newscctv.net/219news/matrix_detail.html?deptId=11471), [KITP Programs](https://www.kitp.ucsb.edu/programs/past)
-- **Open courses:** [KouShare](https://www.koushare.com), [SmartEdu](https://www.smartedu.cn/), [iCourses](https://www.icourses.cn/home/#), [MOOC](https://www.icourse163.org), [Netease Open Course](https://open.163.com/), [Shankar’s *Fundamentals of Physics*: 1](http://open.163.com/special/fundamentalsofphysics/)、[2](http://open.163.com/newview/movie/courseintro?newurl=%2Fspecial%2Fopencourse%2Fphysicsii.html), [NTU OpenCourseWare](http://ocw.aca.ntu.edu.tw/ntu-ocw/)
-- **Education:** [USTC Course Catalog](https://catalog.ustc.edu.cn/plan), [USTC Course Club](https://www.icourse.club/course/), [ACGE](https://www.acge.org.cn/encyclopediaFront/enterEncyclopediaIndex)
-- **Handouts:** [Feynman Lectures](http://www.feynmanlectures.caltech.edu/info/), [David Tong](http://www.damtp.cam.ac.uk/user/tong/teaching.html), [Fitzpatrick](http://farside.ph.utexas.edu/teaching.html), [SJTU Physics](http://phycai.sjtu.edu.cn/pub/webphy/index.html), [Frank van den Bosch](https://campuspress.yale.edu/vdbosch/), [Bai & Murphy: 1](http://i.astro.tsinghua.edu.cn/~xbai/)、[2](https://lweb.cfa.harvard.edu/~namurphy/teaching.html), [Zingale](https://zingale.github.io/classes.html), [Newman](http://websites.umich.edu/~mejn/cp/programs.html)
 
 ### Tools & Programming
 
@@ -69,4 +70,4 @@ layout: default
 ### Work
 
 - **HPC:** [HNU-HPC](https://www.htu.edu.cn/info/main.htm),[Sugon](https://ac.sugon.com/)
-- **Teaching affairs:** [jwc.htu.edu.cn](https://jwc.htu.edu.cn/)
+- **Teaching affairs:** [HNU-Edu](https://jwc.htu.edu.cn/)
