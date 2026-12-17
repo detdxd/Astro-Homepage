@@ -7,10 +7,11 @@ layout: default
 ## Teaching
 
 - 大学物理 College Physics：本科，2022F–2023F，Lecturer
-- [电动力学 Electrodynamics](https://pan.baidu.com/s/1wKhhRpszfJfvgCwMfBF2wQ?pwd=axfy)：本科，2022S TA；2023S–present，Lecturer
-- [天体物理概论 Introduction to Astrophysics](https://pan.baidu.com/s/1DOZqxN--ruUND3oTtD-srA?pwd=5ipd)：本科，2023F–present，Lecturer
-- [高等电动力学 Advanced Electrodynamics](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ)：研究生，2025F–present，Lecturer
-
+- 电动力学 Electrodynamics：本科，2022S TA；2023S–present，Lecturer
+- 天体物理概论 Introduction to Astrophysics：本科，2023F–present，Lecturer
+- 高等电动力学 Advanced Electrodynamics：研究生，2025F–present，Lecturer.
+**讲义**：[《天体物理概论讲义》](https://pan.baidu.com/s/5WPfllPNFnPwcrubatAKX4Q)，[《高等电动力学讲义》](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ).
+  
 ## Research Interests
 
 - **Fields:** High-Energy Astrophysics, Galaxies and Cosmology.
@@ -19,10 +20,10 @@ layout: default
 
 ## Academic Contributions
 
+- Proposed the non-monotonic dependence of giant radio source Formation on the gas environment from MHD simulations (Duan 2026).
 - Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect for jetted lobe evolution (Duan et al. 2025).
 - Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).
 - Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).
-
 **Publication List:** [ORCID](https://orcid.org/0000-0002-6921-1899)
 
 ## Useful Links
