@@ -10,8 +10,7 @@ layout: default
 - 电动力学 Electrodynamics：本科，2022S TA；2023S–present，Lecturer
 - 天体物理概论 Introduction to Astrophysics：本科，2023F–present，Lecturer
 - 高等电动力学 Advanced Electrodynamics：研究生，2025F–present，Lecturer.
-
-**讲义**：[《天体物理概论讲义》](https://pan.baidu.com/s/5WPfllPNFnPwcrubatAKX4Q)，[《高等电动力学讲义》](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ).
+  **讲义**：[《天体物理概论讲义》](https://pan.baidu.com/s/5WPfllPNFnPwcrubatAKX4Q)，[《高等电动力学讲义》](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ).
   
 ## Research Interests
 
