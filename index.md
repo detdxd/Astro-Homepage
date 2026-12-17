@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Xiaodong Duan（段晓东）
+## 段晓东 (Xiaodong Duan）
 
 ## Teaching
 
