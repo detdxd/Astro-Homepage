@@ -36,19 +36,19 @@ layout: default
 - **Education:** [USTC Course Catalog](https://catalog.ustc.edu.cn/plan), [USTC Course Club](https://www.icourse.club/course/), [ACGE](https://www.acge.org.cn/encyclopediaFront/enterEncyclopediaIndex)
 - **Handouts:** [Feynman Lectures](http://www.feynmanlectures.caltech.edu/info/), [David Tong](http://www.damtp.cam.ac.uk/user/tong/teaching.html), [Fitzpatrick](http://farside.ph.utexas.edu/teaching.html), [Frank van den Bosch](https://campuspress.yale.edu/vdbosch/), [Bai & Murphy: 1](http://i.astro.tsinghua.edu.cn/~xbai/)、[2](https://lweb.cfa.harvard.edu/~namurphy/teaching.html), [Zingale](https://zingale.github.io/classes.html), [Newman](http://websites.umich.edu/~mejn/cp/programs.html)
 
-### Literature & Journals
+### Literature
 
-- **Papers:** [arXiv](https://arxiv.org/archive/astro-ph), [SciX](https://scixplorer.org/), [INSPIRE](https://inspirehep.net/), [Web of Science](https://apps.webofknowledge.com/), [DBdata](https://dbdata.com/search/), [Sci-Hub](https://sci-hub.se/)
+- **Papers:** [arXiv](https://arxiv.org/archive/astro-ph), [SciX](https://scixplorer.org/), [Web of Science](https://apps.webofknowledge.com/), [Sci-Hub](https://sci-hub.se/)
 - **Journals:** [ApJ](https://iopscience.iop.org/journal/0004-637X)（[L](https://iopscience.iop.org/journal/2041-8205)、[S](https://iopscience.iop.org/journal/0067-0049)）, [MNRAS](https://academic.oup.com/mnras/advance-articles), [A&A](https://www.aanda.org/), [RAA](http://www.raa-journal.org/); [PRD](https://journals.aps.org/prd/), [SCPMA](https://www.sciengine.com/SCPMA/home), [JCAP](https://iopscience.iop.org/journal/1475-7516), [JHEAP](https://www.sciencedirect.com/journal/journal-of-high-energy-astrophysics); [Nature Physics](https://www.nature.com/nphys/), [Nature Astronomy](https://www.nature.com/natastron/); [ARA&A](https://www.annualreviews.org/journal/astro), [A&AR](https://link.springer.com/journal/159), [New Astronomy Reviews](https://www.sciencedirect.com/journal/new-astronomy-reviews); [Nature](https://www.nature.com/), [Science](https://www.science.org/)
-- **中文期刊:** [天文学进展](http://center.shao.ac.cn/twxjz/index.htm), [天文学报](http://www.twxb.org/twxb/home), [中国科学](https://www.scichina.com/), [物理与工程](https://gkwl.cbpt.cnki.net/WKD3/WebPublication/index.aspx?mid=GKWL)
-- **Books:** [Springer](https://link.springer.com/), [Wiley](https://onlinelibrary.wiley.com/), [Cambridge](https://www.cambridge.org/core/what-we-publish/textbooks), [Douban](https://www.douban.com/doulist/112364872/), [ScienceReading](https://book.sciencereading.cn/shop/main/Login/shopFrame.do), [ERA](https://science.nrao.edu/opportunities/courses/era)
+- **中文期刊:** [天文学进展](http://center.shao.ac.cn/twxjz/index.htm), [天文学报](http://www.twxb.org/twxb/home), [中国科学](https://www.scichina.com/), [物理与工程](https://gkwl.cbpt.cnki.net/WKD3/WebPublication/index.aspx?mid=GKWL).
+
 
 ### Societies & Institutions
 
 - **Societies:** [CAS](http://astronomy.pmo.cas.cn/), [CPS](http://www.cps-net.org.cn/), [AAS](https://aas.org/), [APS](https://www.aps.org/)、[EAS](https://eas.unige.ch/index.jsp), [IAU](https://www.iau.org/), [IUPAP](https://iupap.org/)
 - **Organizations:** [NAO](https://nao.cas.cn/), [PMO](http://www.pmo.cas.cn/), [SHAO](http://www.shao.ac.cn/), [NADC](https://nadc.china-vo.org/), [NASA](https://www.nasa.gov/), [NRAO](https://science.nrao.edu/), [ESO](https://www.eso.org/public/)
 
-### Observatories & Experiments
+### Observatories
 
 - **Radio:** [LOFAR](https://www.lofar-surveys.org/), [ALMA](https://www.eso.org/public/teles-instr/alma/), [SKA](https://www.skatelescope.org/the-ska-project/), [FAST](https://fast.bao.ac.cn/)
 - **Optical/UV/IR:** [SDSS](https://www.sdss.org/), [HST](https://www.nasa.gov/mission_pages/hubble/main/index.html), [JWST](https://www.nasa.gov/mission_pages/webb/main/index.html), [LAMOST](http://www.lamost.org/public/), [CSST](http://nao.cas.cn/csst/)
@@ -58,16 +58,16 @@ layout: default
 
 ### Codes & Simulations
 
-- **Codes:** [AMRVAC](http://amrvac.org/), [PLUTO](http://plutocode.ph.unito.it/), [AstroNumiX](https://astronomix-mhd.web.app/index.html), [ZEUS-MP](https://github.com/bwoshea/ZEUS-MP_2), [BHAC](https://bhac.science/), [Athena++](https://princetonuniversity.github.io/athena/download.html), [ILGRMHD](http://astro.phys.wvu.edu/zetienne/ILGRMHD/index.html), [RAMSES](https://bitbucket.org/rteyssie/ramses/src/master/), [Enzo](https://enzo-project.org/), [Arepo](https://arepo-code.org/), [MESA](https://docs.mesastar.org/)
+- **Codes:** [AMRVAC](http://amrvac.org/), [PLUTO](http://plutocode.ph.unito.it/), [AstroNumiX](https://astronomix-mhd.web.app/index.html), [ZEUS-MP](https://github.com/bwoshea/ZEUS-MP_2), [BHAC](https://bhac.science/), [Athena++](https://princetonuniversity.github.io/athena/download.html), [ILGRMHD](http://astro.phys.wvu.edu/zetienne/ILGRMHD/index.html), [RAMSES](https://bitbucket.org/rteyssie/ramses/src/master/), [Enzo](https://enzo-project.org/), [Arepo](https://arepo-code.org/), [MESA](https://docs.mesastar.org/).
 - **Simulations:** [IllustrisTNG](https://www.tng-project.org/), [EAGLE](http://eagle.strw.leidenuniv.nl/), [FIRE](https://fire.northwestern.edu/), [SIMBA](http://simba.roe.ac.uk/), [Skies & Universes](http://skiesanduniverses.iaa.es/).
 
 
 ### Tools & Programming
 
-- **Tools:** [WolframAlpha](https://www.wolframalpha.com/), [ShareLaTeX](https://latex.cstcloud.cn/project), [Overleaf](https://www.overleaf.com/project), [VisIt](https://wci.llnl.gov/simulation/computer-codes/visit), [ParaView](https://www.paraview.org/)、[WebPlotDigitizer](https://apps.automeris.io/wpd/), [Windy](https://www.windy.com/?35.187,113.803,5)
-- **Coding:** [Xue8](https://www.xue8nav.com), [Runoob](https://www.runoob.com/), [Yiibai](https://www.yiibai.com/), [Python](https://www.python.org/), [SciPy Lectures](http://scipy-lectures.org/), [Conda](https://anaconda.org/), [SciPy](https://www.scipy.org/), [Matplotlib](https://matplotlib.org/), [yt](https://yt-project.org/doc/), [Cloudy](https://gitlab.nublado.org/cloudy/cloudy), [Astropy](https://www.astropy.org/), [AtomDB](http://www.atomdb.org/)
+- **Tools:** [WolframAlpha](https://www.wolframalpha.com/), [ShareLaTeX](https://latex.cstcloud.cn/project), [Overleaf](https://www.overleaf.com/project), [VisIt](https://wci.llnl.gov/simulation/computer-codes/visit), [ParaView](https://www.paraview.org/)、[WebPlotDigitizer](https://apps.automeris.io/wpd/), [Windy](https://www.windy.com/?35.187,113.803,5).
+- **Coding:** [Xue8](https://www.xue8nav.com), [Runoob](https://www.runoob.com/), [Yiibai](https://www.yiibai.com/), [Python](https://www.python.org/), [SciPy Lectures](http://scipy-lectures.org/), [Conda](https://anaconda.org/), [SciPy](https://www.scipy.org/), [Matplotlib](https://matplotlib.org/), [yt](https://yt-project.org/doc/), [Cloudy](https://gitlab.nublado.org/cloudy/cloudy), [Astropy](https://www.astropy.org/), [AtomDB](http://www.atomdb.org/).
 
 ### Work
 
-- **HPC:** [HNU-HPC](https://www.htu.edu.cn/info/main.htm),[Sugon](https://ac.sugon.com/)
-- **Teaching affairs:** [HNU-Edu](https://jwc.htu.edu.cn/)
+- **HPC:** [HNU-HPC](https://www.htu.edu.cn/info/main.htm),[Sugon](https://ac.sugon.com/).
+- **Teaching affairs:** [HNU-Edu](https://jwc.htu.edu.cn/).
