@@ -12,7 +12,7 @@ layout: default
 - 高等电动力学 Advanced Electrodynamics：研究生，2025F–present，Lecturer.  
 **讲义**：[《天体物理概论讲义》](https://pan.baidu.com/s/5WPfllPNFnPwcrubatAKX4Q)，[《高等电动力学讲义》](https://pan.baidu.com/s/5cWtxIvCGckwtDyPct-OUAQ).
   
-## Research Interests
+## Research
 
 - **Fields:** High-Energy Astrophysics, Galaxies and Cosmology.
 - **Methods:** Numerical Simulation, Analytical Estimation.
@@ -23,7 +23,7 @@ layout: default
 - Proposed the non-monotonic dependence of giant radio source formation on the gas environment from MHD simulations (Duan 2026).
 - Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect for jetted lobe evolution (Duan et al. 2025).
 - Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).
-- Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).
+- Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).  
 **List:** [ORCID](https://orcid.org/0000-0002-6921-1899)
 
 ## Useful Links
