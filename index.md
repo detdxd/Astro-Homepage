@@ -20,7 +20,7 @@ layout: default
 
 ## Academic Contributions
 
-- Proposed the non-monotonic dependence of giant radio source Formation on the gas environment from MHD simulations (Duan 2026).
+- Proposed the non-monotonic dependence of giant radio source formation on the gas environment from MHD simulations (Duan 2026).
 - Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect for jetted lobe evolution (Duan et al. 2025).
 - Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).
 - Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).
