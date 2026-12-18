@@ -18,8 +18,8 @@ layout: default
 - **Methods:** Numerical Simulation, Analytical Estimation.
 - **Topics:** AGN Jets, AGN Feedback, ICM, CGM, IGM, …
 - **Publications**:  
---Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect and non-monotonic dependence of radio lobe propagation on the gas environment (Duan et al. 2025; Duan 2026).
---Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).
+--Carried out MHD simulations of giant radio source formation and proposed the “lower power–larger bubble” effect and non-monotonic dependence of radio lobe propagation on the gas environment (Duan et al. 2025; Duan 2026).  
+--Estimated the mass of AGN bubble wake flows and derived their related physical properties (Duan & Guo 2018, 2024).  
 --Estimated and clarified the energy coupling efficiency of spherical outbursts, and computed the energy coupling efficiency of AGN jet feedback (Duan & Guo 2020).  
 *List:* [ORCID](https://orcid.org/0000-0002-6921-1899)
 
